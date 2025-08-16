@@ -1,0 +1,31 @@
+{
+  "name": "tera",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheTimelessX/Tera.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheTimelessX/Tera/issues"
+  },
+  "homepage": "https://github.com/TheTimelessX/Tera#readme",
+  "dependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node-rsa": "^1.1.4",
+    "axios": "^1.11.0",
+    "better-sqlite3": "^12.2.0",
+    "crypto-js": "^4.2.0",
+    "node-rsa": "^1.1.1"
+  }
+}
